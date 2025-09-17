@@ -8,7 +8,7 @@ public sealed class DocumentoFactory : IDocumentoFactory
         { typeof(WordDocumento), () => new WordDocumento() }
     };
 
-    public IDocumento Criar<T>() where T : class
+    public IDocumento Criar<T>() where T : class, IDocumento
     {
         if(!_documentos.TryGetValue(typeof(T), out var documento))
             throw new InvalidOperationException(

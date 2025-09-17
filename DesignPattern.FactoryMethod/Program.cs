@@ -28,3 +28,4 @@ Console.WriteLine("Finalizado impressão do documento Word");
 
 //ainda é possível fazer factory com classes concretas de factory e não genérica
 //viável quando são poucos variações de classes para instanciar.
+//pode ser usado com template method e strategy pattern.
