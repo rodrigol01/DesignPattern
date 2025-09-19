@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.FactoryMethod", "DesignPattern.FactoryMethod\DesignPattern.FactoryMethod.csproj", "{C8C72624-FF1C-4CFD-B4AC-C8AD0EFD9F23}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.AbstractFactory", "DesignPattern.AbstractFactory\DesignPattern.AbstractFactory.csproj", "{5CCE8A55-685C-456D-90A4-A0D2D7DAA640}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{C8C72624-FF1C-4CFD-B4AC-C8AD0EFD9F23}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C8C72624-FF1C-4CFD-B4AC-C8AD0EFD9F23}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C8C72624-FF1C-4CFD-B4AC-C8AD0EFD9F23}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CCE8A55-685C-456D-90A4-A0D2D7DAA640}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CCE8A55-685C-456D-90A4-A0D2D7DAA640}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CCE8A55-685C-456D-90A4-A0D2D7DAA640}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CCE8A55-685C-456D-90A4-A0D2D7DAA640}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
