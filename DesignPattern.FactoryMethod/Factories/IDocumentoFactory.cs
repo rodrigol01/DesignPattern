@@ -1,4 +1,6 @@
-namespace DesignPattern.FactoryMethod;
+using DesignPattern.FactoryMethod.Objetos;
+
+namespace DesignPattern.FactoryMethod.Factories;
 
 public interface IDocumentoFactory
 {

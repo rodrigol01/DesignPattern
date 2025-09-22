@@ -1,3 +1,6 @@
+using DesignPattern.AbstractFactory.Factories;
+using DesignPattern.AbstractFactory.FamiliasDeObjetos;
+
 ExecutarPagamento(new PagamentoCartaoCreditoFactory(), 250.00m);
 ExecutarPagamento(new PagamentoPixFactory(), 180.00m);
 return;

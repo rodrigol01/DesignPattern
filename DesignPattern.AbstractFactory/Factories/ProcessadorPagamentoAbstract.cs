@@ -1,5 +1,7 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
+namespace DesignPattern.AbstractFactory.Factories;
+
 public abstract class ProcessadorPagamentoAbstract
 {
     //utilizando o recurso do template method junto do abstract factory

@@ -1,6 +1,8 @@
 ﻿//Exemplo de factory totalmente genérica.
 
 using DesignPattern.FactoryMethod;
+using DesignPattern.FactoryMethod.Factories;
+using DesignPattern.FactoryMethod.Objetos;
 
 var genericFactory = new GenericDocumentoFactory();
 

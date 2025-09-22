@@ -1,3 +1,7 @@
+using DesignPattern.AbstractFactory.Objetos;
+
+namespace DesignPattern.AbstractFactory.Factories;
+
 public interface IPagamentoFactory
 {
     public ProcessadorPagamentoAbstract CriarProcessadorPagamento();
