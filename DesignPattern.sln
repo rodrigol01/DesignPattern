@@ -12,6 +12,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.Ad
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesingPattern.Structural.Bridge", "DesingPattern.Structural.Bridge\DesingPattern.Structural.Bridge.csproj", "{39079EA8-8B73-4E43-A5C4-1FFA2A940F72}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.Decorator", "DesignPattern.Structural.Decorator\DesignPattern.Structural.Decorator.csproj", "{68607A79-1FFE-4886-90CE-1E2666D65EC9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -42,5 +44,9 @@ Global
 		{39079EA8-8B73-4E43-A5C4-1FFA2A940F72}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{39079EA8-8B73-4E43-A5C4-1FFA2A940F72}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{39079EA8-8B73-4E43-A5C4-1FFA2A940F72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68607A79-1FFE-4886-90CE-1E2666D65EC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68607A79-1FFE-4886-90CE-1E2666D65EC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68607A79-1FFE-4886-90CE-1E2666D65EC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68607A79-1FFE-4886-90CE-1E2666D65EC9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

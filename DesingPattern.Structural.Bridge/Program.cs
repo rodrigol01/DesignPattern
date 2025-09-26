@@ -1,5 +1,8 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
+using DesingPattern.Structural.Bridge.ImplementorAndConcreteImplementor;
+using DesingPattern.Structural.Bridge.RefinedClasses;
+
 INotificationChannel channel = new WhatsAppNotificationChannel();
 
 var welcomeNotification = new WelcomeNotification(channel);
