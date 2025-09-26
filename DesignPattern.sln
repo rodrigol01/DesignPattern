@@ -1,14 +1,16 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.FactoryMethod", "DesignPattern.FactoryMethod\DesignPattern.FactoryMethod.csproj", "{C8C72624-FF1C-4CFD-B4AC-C8AD0EFD9F23}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Creational.FactoryMethod", "DesignPattern.Creational.FactoryMethod\DesignPattern.Creational.FactoryMethod.csproj", "{C8C72624-FF1C-4CFD-B4AC-C8AD0EFD9F23}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.AbstractFactory", "DesignPattern.AbstractFactory\DesignPattern.AbstractFactory.csproj", "{5CCE8A55-685C-456D-90A4-A0D2D7DAA640}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Creational.AbstractFactory", "DesignPattern.Creational.AbstractFactory\DesignPattern.Creational.AbstractFactory.csproj", "{5CCE8A55-685C-456D-90A4-A0D2D7DAA640}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Builder", "DesignPattern.Builder\DesignPattern.Builder.csproj", "{C06BCFB8-F027-441B-926F-364FDAA4722E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Creational.Builder", "DesignPattern.Creational.Builder\DesignPattern.Creational.Builder.csproj", "{C06BCFB8-F027-441B-926F-364FDAA4722E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Prototype", "DesignPattern.Prototype\DesignPattern.Prototype.csproj", "{67A4A477-D79A-459E-8710-06EC25220F31}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Creational.Prototype", "DesignPattern.Creational.Prototype\DesignPattern.Creational.Prototype.csproj", "{67A4A477-D79A-459E-8710-06EC25220F31}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Adapter", "DesignPattern.Adapter\DesignPattern.Adapter.csproj", "{ABE59C7B-9DAD-4D79-ACD7-932973740E18}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.Adapter", "DesignPattern.Structural.Adapter\DesignPattern.Structural.Adapter.csproj", "{ABE59C7B-9DAD-4D79-ACD7-932973740E18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesingPattern.Structural.Bridge", "DesingPattern.Structural.Bridge\DesingPattern.Structural.Bridge.csproj", "{39079EA8-8B73-4E43-A5C4-1FFA2A940F72}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -36,5 +38,9 @@ Global
 		{ABE59C7B-9DAD-4D79-ACD7-932973740E18}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{ABE59C7B-9DAD-4D79-ACD7-932973740E18}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{ABE59C7B-9DAD-4D79-ACD7-932973740E18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39079EA8-8B73-4E43-A5C4-1FFA2A940F72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39079EA8-8B73-4E43-A5C4-1FFA2A940F72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39079EA8-8B73-4E43-A5C4-1FFA2A940F72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39079EA8-8B73-4E43-A5C4-1FFA2A940F72}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
