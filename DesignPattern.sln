@@ -14,9 +14,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesingPattern.Structural.Br
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.Decorator", "DesignPattern.Structural.Decorator\DesignPattern.Structural.Decorator.csproj", "{68607A79-1FFE-4886-90CE-1E2666D65EC9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Composite", "DesignPattern.Composite\DesignPattern.Composite.csproj", "{8A423823-CF88-4C38-A762-30765F9C4E7B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.Composite", "DesignPattern.Structural.Composite\DesignPattern.Structural.Composite.csproj", "{8A423823-CF88-4C38-A762-30765F9C4E7B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Facade", "DesignPattern.Facade\DesignPattern.Facade.csproj", "{2D239E39-5B74-47A9-9D66-6A7B2A2413FC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.Facade", "DesignPattern.Structural.Facade\DesignPattern.Structural.Facade.csproj", "{2D239E39-5B74-47A9-9D66-6A7B2A2413FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesginPattern.Structural.FlyWeight", "DesginPattern.Structural.FlyWeight\DesginPattern.Structural.FlyWeight.csproj", "{342E0230-99C1-4C31-8E89-C743C805F33C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -60,5 +62,9 @@ Global
 		{2D239E39-5B74-47A9-9D66-6A7B2A2413FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2D239E39-5B74-47A9-9D66-6A7B2A2413FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2D239E39-5B74-47A9-9D66-6A7B2A2413FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{342E0230-99C1-4C31-8E89-C743C805F33C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{342E0230-99C1-4C31-8E89-C743C805F33C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{342E0230-99C1-4C31-8E89-C743C805F33C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{342E0230-99C1-4C31-8E89-C743C805F33C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
