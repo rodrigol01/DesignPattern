@@ -18,11 +18,13 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.Co
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.Facade", "DesignPattern.Structural.Facade\DesignPattern.Structural.Facade.csproj", "{2D239E39-5B74-47A9-9D66-6A7B2A2413FC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesginPattern.Structural.FlyWeight", "DesginPattern.Structural.FlyWeight\DesginPattern.Structural.FlyWeight.csproj", "{342E0230-99C1-4C31-8E89-C743C805F33C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.FlyWeight", "DesignPattern.Structural.FlyWeight\DesignPattern.Structural.FlyWeight.csproj", "{342E0230-99C1-4C31-8E89-C743C805F33C}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.Proxy", "DesignPattern.Structural.Proxy\DesignPattern.Structural.Proxy.csproj", "{BFDF8B7B-8E47-4DBA-82AA-07B48F808D5C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.ChainOfResponsability", "DesignPattern.ChainOfResponsability\DesignPattern.ChainOfResponsability.csproj", "{C905D7DE-2175-496D-A9F9-DBA8A01D70AD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.ChainOfResponsability", "DesignPattern.Behavioral.ChainOfResponsability\DesignPattern.Behavioral.ChainOfResponsability.csproj", "{C905D7DE-2175-496D-A9F9-DBA8A01D70AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.Command", "DesignPattern.Behavioral.Command\DesignPattern.Behavioral.Command.csproj", "{A6E32D92-6330-4D8B-95F5-D0D58D9B7483}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -78,5 +80,9 @@ Global
 		{C905D7DE-2175-496D-A9F9-DBA8A01D70AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C905D7DE-2175-496D-A9F9-DBA8A01D70AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C905D7DE-2175-496D-A9F9-DBA8A01D70AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6E32D92-6330-4D8B-95F5-D0D58D9B7483}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6E32D92-6330-4D8B-95F5-D0D58D9B7483}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6E32D92-6330-4D8B-95F5-D0D58D9B7483}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6E32D92-6330-4D8B-95F5-D0D58D9B7483}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
