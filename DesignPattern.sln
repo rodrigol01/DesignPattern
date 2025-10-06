@@ -22,6 +22,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesginPattern.Structural.Fl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Structural.Proxy", "DesignPattern.Structural.Proxy\DesignPattern.Structural.Proxy.csproj", "{BFDF8B7B-8E47-4DBA-82AA-07B48F808D5C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.ChainOfResponsability", "DesignPattern.ChainOfResponsability\DesignPattern.ChainOfResponsability.csproj", "{C905D7DE-2175-496D-A9F9-DBA8A01D70AD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -72,5 +74,9 @@ Global
 		{BFDF8B7B-8E47-4DBA-82AA-07B48F808D5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BFDF8B7B-8E47-4DBA-82AA-07B48F808D5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BFDF8B7B-8E47-4DBA-82AA-07B48F808D5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C905D7DE-2175-496D-A9F9-DBA8A01D70AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C905D7DE-2175-496D-A9F9-DBA8A01D70AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C905D7DE-2175-496D-A9F9-DBA8A01D70AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C905D7DE-2175-496D-A9F9-DBA8A01D70AD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
