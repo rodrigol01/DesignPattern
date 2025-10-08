@@ -1,17 +1,10 @@
 namespace DesginPattern.FlyWeigth.Objeto;
 
-public class NotaFiscalItem
+public class NotaFiscalItem(Produto produto, int quantidade, decimal precoUnitario)
 {
-    public Produto Produto { get; }
-    public int Quantidade { get; }
-    public decimal PrecoUnitario { get; }
-
-    public NotaFiscalItem(Produto produto, int quantidade, decimal precoUnitario)
-    {
-        Produto = produto;
-        Quantidade = quantidade;
-        PrecoUnitario = precoUnitario;
-    }
+    public Produto Produto { get; } = produto;
+    public int Quantidade { get; } = quantidade;
+    public decimal PrecoUnitario { get; } = precoUnitario;
 
     public void ExibirDetalhes()
     {

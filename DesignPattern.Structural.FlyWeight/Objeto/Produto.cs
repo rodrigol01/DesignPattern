@@ -1,19 +1,11 @@
 namespace DesginPattern.FlyWeigth.Objeto;
 
-public class Produto
+public class Produto(string codigo, string descricao, string unidadeDeMedida, decimal aliquotaIcms)
 {
-    public string Codigo { get; }
-    public string Descricao { get; }
-    public string UnidadeDeMedida { get; }
-    public decimal AliquotaIcms { get; }
-
-    public Produto(string codigo, string descricao, string unidadeDeMedida, decimal aliquotaIcms)
-    {
-        Codigo = codigo;
-        Descricao = descricao;
-        UnidadeDeMedida = unidadeDeMedida;
-        AliquotaIcms = aliquotaIcms;
-    }
+    public string Codigo { get; } = codigo;
+    public string Descricao { get; } = descricao;
+    public string UnidadeDeMedida { get; } = unidadeDeMedida;
+    public decimal AliquotaIcms { get; } = aliquotaIcms;
 
     public void ExibirInfoCompartilhada()
     {

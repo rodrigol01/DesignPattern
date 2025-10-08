@@ -26,6 +26,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.Ch
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.Command", "DesignPattern.Behavioral.Command\DesignPattern.Behavioral.Command.csproj", "{A6E32D92-6330-4D8B-95F5-D0D58D9B7483}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.Iterator", "DesignPattern.Behavioral.Iterator\DesignPattern.Behavioral.Iterator.csproj", "{512D0A33-6C4A-4E8F-9500-E186E6EF9BDC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -84,5 +86,9 @@ Global
 		{A6E32D92-6330-4D8B-95F5-D0D58D9B7483}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A6E32D92-6330-4D8B-95F5-D0D58D9B7483}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A6E32D92-6330-4D8B-95F5-D0D58D9B7483}.Release|Any CPU.Build.0 = Release|Any CPU
+		{512D0A33-6C4A-4E8F-9500-E186E6EF9BDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{512D0A33-6C4A-4E8F-9500-E186E6EF9BDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{512D0A33-6C4A-4E8F-9500-E186E6EF9BDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{512D0A33-6C4A-4E8F-9500-E186E6EF9BDC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
