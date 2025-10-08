@@ -1,4 +1,4 @@
-namespace DesignPattern.Behavioral.Iterator;
+namespace DesignPattern.Behavioral.Iterator.Iterable;
 
 public class Order(int id, string product, decimal price)
 {
