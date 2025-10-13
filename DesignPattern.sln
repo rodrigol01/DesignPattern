@@ -30,6 +30,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.It
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.Mediator", "DesignPattern.Behavioral.Mediator\DesignPattern.Behavioral.Mediator.csproj", "{080056F4-99AA-44A1-892B-BB8AAF2F29F1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.Memento", "DesignPattern.Behavioral.Memento\DesignPattern.Behavioral.Memento.csproj", "{DBB78AD2-1987-4ACC-8AEB-BA448983F043}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -96,5 +98,9 @@ Global
 		{080056F4-99AA-44A1-892B-BB8AAF2F29F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{080056F4-99AA-44A1-892B-BB8AAF2F29F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{080056F4-99AA-44A1-892B-BB8AAF2F29F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBB78AD2-1987-4ACC-8AEB-BA448983F043}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBB78AD2-1987-4ACC-8AEB-BA448983F043}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBB78AD2-1987-4ACC-8AEB-BA448983F043}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBB78AD2-1987-4ACC-8AEB-BA448983F043}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
