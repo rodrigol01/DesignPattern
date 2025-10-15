@@ -34,6 +34,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.Me
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.Strategy", "DesignPattern.Behavioral.Strategy\DesignPattern.Behavioral.Strategy.csproj", "{DAF0F787-A69E-488B-9285-21596D19BEC4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPattern.Behavioral.Observer", "DesignPattern.Behavioral.Observer\DesignPattern.Behavioral.Observer.csproj", "{93E912B6-B1C1-4DF9-80BC-1E7EAD7EC583}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -108,5 +110,9 @@ Global
 		{DAF0F787-A69E-488B-9285-21596D19BEC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DAF0F787-A69E-488B-9285-21596D19BEC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DAF0F787-A69E-488B-9285-21596D19BEC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{93E912B6-B1C1-4DF9-80BC-1E7EAD7EC583}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93E912B6-B1C1-4DF9-80BC-1E7EAD7EC583}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93E912B6-B1C1-4DF9-80BC-1E7EAD7EC583}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93E912B6-B1C1-4DF9-80BC-1E7EAD7EC583}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
